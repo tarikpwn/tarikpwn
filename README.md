@@ -1,26 +1,10 @@
 <div align="center">
   <a href="https://github.com/tarikpwn">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=39D353&background=0D111700&center=true&vCenter=true&width=760&lines=root@tarikpwn:~#%20whoami%20%26%26%20cat%20stack.txt;Compiling%20gamemode.pwn...%20%5BOK%5D;Running%20web_build.sh%20--target%3Dproduction;PAWN%20%7C%20HTML%20%7C%20Python%20%7C%20C%23%20%7C%20C%2B%2B" alt="tarikpwn terminal animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2200&pause=900&color=39D353&background=0D111700&center=true&vCenter=true&width=600&height=70&lines=%3C%2F%3E+tarikdev;%3C%2F%3E+tarikpwn;Web+Developer+%26+Game+Scripter;PAWN+(.pwn)+%7C+HTML+%7C+Python+%7C+C%23+%7C+C%2B%2B" alt="tarikdev / tarikpwn typing animation" />
   </a>
 </div>
 
 <br>
-
-<div align="center">
-  <pre>
-$ ssh tarikpwn@github.com
-[ok] session established
-$ cat profile.json
-{
-  "user": "tarikpwn",
-  "role": "Web Developer & Game Scripter",
-  "focus": ["Web Apps", "PAWN (.pwn)", "SA-MP / open.mp", "Tools"],
-  "status": "building && debugging"
-}
-  </pre>
-</div>
-
----
 
 ### 👋 About Me
 
