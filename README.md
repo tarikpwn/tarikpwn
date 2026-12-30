@@ -4,7 +4,8 @@
 
 <br>
 
-<div align="center">
+<div align="center">![Uploading banner.png…]()
+
   <a href="https://github.com/tarikpwn">
     <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&pause=1000&color=39D353&background=0D111700&center=true&vCenter=true&width=500&lines=tarikpwn;Web+Developer+%26+Coder;PAWN+%7C+HTML+%7C+Python;C%23+%7C+C%2B%2B" alt="tarikpwn typing SVG" />
   </a>
