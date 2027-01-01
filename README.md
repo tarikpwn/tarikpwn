@@ -77,3 +77,10 @@ Web Developer & Game Scripter focused on clean interfaces, fast tools, and multi
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=tarikpwn&color=39D353&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
+
+## 📊 GitHub Stats:
+
+<p align="left">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tarikpwn&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="tarikpwn's GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarikpwn&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+</p>
