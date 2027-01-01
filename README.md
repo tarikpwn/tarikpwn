@@ -1,11 +1,6 @@
 <div align="center">
-  <a href="https://github.com/tarikpwn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2200&pause=900&color=39D353&background=0D111700&center=true&vCenter=true&width=600&height=70&lines=%3C%2F%3E+tarikdev;%3C%2F%3E+tarikpwn;Web+Developer+%26+Game+Scripter;PAWN+(.pwn)+%7C+HTML+%7C+Python+%7C+C%23+%7C+C%2B%2B" alt="tarikdev / tarikpwn typing animation" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=435&lines=%3C%2F%3E+tarikpwn" alt="Typing SVG" />
 </div>
-
-<br>
-
 ### 👋 About Me
 
 Web Developer & Game Scripter focused on clean interfaces, fast tools, and multiplayer scripting — from **HTML/CSS/JS** builds to **PAWN (`.pwn`)** systems.
